@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kai's projects/Candy Galaxy/Home</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      body {
+        background-color: #111827;
+        color: white;
+      }
+
+      .carouselImg {
+        height: 500px;
+        object-fit: cover;
+      }
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 40px;
+        margin-bottom: 40px;
+      }
+
+      .card {
+        color: black;
+      }
+
+      .card img {
+        height: 250px;
+        object-fit: cover;
+      }
+
+      .navbar-brand {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Candy Galaxy</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Candy</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Specials</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Checkout</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="1"
+        ></button>
+
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="Gummy.jpg" class="d-block w-100 carouselImg" alt="Gummy" />
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="Lolypop.jpg"
+            class="d-block w-100 carouselImg"
+            alt="Lollipop"
+          />
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="Chocolate.jpg"
+            class="d-block w-100 carouselImg"
+            alt="Chocolate"
+          />
+        </div>
+      </div>
+
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- Cards -->
+    <div class="container">
+      <!-- Gummies -->
+      <div class="card" style="width: 18rem">
+        <img src="Gummy.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Gummies</h5>
+          <p class="card-text">One of our best candies! Try now!</p>
+          <p>Price: $3</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- Lollipop -->
+      <div class="card" style="width: 18rem">
+        <img src="Lolypop.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Lollipop</h5>
+          <p class="card-text">
+            One of the most well known candies. Get it now!
+          </p>
+          <p>Price: $3</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- Chocolate -->
+      <div class="card" style="width: 18rem">
+        <img src="Chocolate.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Chocolate Bars</h5>
+          <p class="card-text">
+            Such a famous candy. Get now before they run out!
+          </p>
+          <p>Price: $3</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- Candy Corn -->
+      <div class="card" style="width: 18rem">
+        <img src="CandyCorn.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Candy Corn</h5>
+          <p class="card-text">
+            Ready for Halloween? Get this spooky candy now!
+          </p>
+          <p>Price: $4</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- Hershey Kisses -->
+      <div class="card" style="width: 18rem">
+        <img src="HershyKisses.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Hershey Kisses</h5>
+          <p class="card-text">Don't you remember these? Yummy!</p>
+          <p>Price: $1</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- Smarties -->
+      <div class="card" style="width: 18rem">
+        <img src="Smarties.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Smarties</h5>
+          <p class="card-text">A classic. One of the best!</p>
+          <p>Price: $2</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- Starburst -->
+      <div class="card" style="width: 18rem">
+        <img src="Starburst.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Starburst</h5>
+          <p class="card-text">
+            My personal favorite! Better get it before I eat it all!
+          </p>
+          <p>Price: $2</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- KitKat -->
+      <div class="card" style="width: 18rem">
+        <img src="KitKat.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">KitKat</h5>
+          <p class="card-text">These are delicious!</p>
+          <p>Price: $2</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+
+      <!-- Ghirardelli -->
+      <div class="card" style="width: 18rem">
+        <img src="Ghirardelli.jpg" class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Ghirardelli</h5>
+          <p class="card-text">One of the most famous chocolates ever made!</p>
+          <p>Price: $5</p>
+          <a href="Checkout.html" class="btn btn-primary">Buy Now!</a>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+/* style for heading one*/
+body {
+    background-color: chocolate;
+    font: 18px Arail, sans-serif
+}
+h1 {
+    color:cadetblue;
+}
+
+#ComputerMap{
+    color: aqua;
+}

@@ -1,0 +1,22 @@
+.navbar {
+  background-color: rgb(122, 30, 207) !important;
+}
+
+.carouselImg {
+  height: 400px;
+  object-fit: cover;
+}
+
+.container {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+body {
+  background-color: aqua;
+}
+
+.card-img-top {
+  height: 200;
+}

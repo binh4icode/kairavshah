@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kai's project/Clicker/clicker</title>
+  </head>
+  <body>
+    <h1 id="header">Welcome to the totaly not suspicious clicker game</h1>
+    <p>Score: <spam id="score"></spam></p>
+    <button id="btn">Click To Earn Score</button>
+    <button id="btn2">
+      Click to earn 1 more score per click. Cost: 25 clicks
+    </button>
+    <button id="btn3">
+      Click to earn 20 more score per click. Cost 250 clicks
+    </button>
+    <button id="btn4">
+      Click to earn 100 more score per click. Cost 1k clicks
+    </button>
+    <button id="btn5">Click to earn 1000 more score per click. Cost 10k</button>
+    <script>
+      var score = 0;
+      var click = 1;
+      var mulitple = 1;
+      var score_display = document.getElementById("score");
+
+      score_display.innerHTML = score;
+
+      var button = document.getElementById("btn");
+
+      button.addEventListener("click", () => {
+        score = score + click;
+        score_display.innerHTML = score;
+      });
+
+      var upgrade_clicker = document.getElementById("btn2");
+
+      upgrade_clicker.addEventListener("click", () => {
+        if (score >= 25) {
+          click = click + 1;
+          score = score - 25;
+          score_display.innerHTML = score;
+        }
+      });
+
+      var upgrade_clicker = document.getElementById("btn3");
+
+      upgrade_clicker.addEventListener("click", () => {
+        if (score >= 250) {
+          click = click + 20;
+          score = score - 250;
+          score_display.innerHTML = score;
+        }
+      });
+
+      var upgrade_clicker = document.getElementById("btn4");
+
+      upgrade_clicker.addEventListener("click", () => {
+        if (score >= 1000) {
+          click = click + 100;
+          score = score - 1000;
+          score_display.innerHTML = score;
+        }
+      });
+
+      var upgrade_clicker = document.getElementById("btn4");
+
+      upgrade_clicker.addEventListener("click", () => {
+        if (score >= 10000) {
+          click = click + 1000;
+          score = score - 10000;
+          score_display.innerHTML = score;
+        }
+      });
+    </script>
+  </body>
+</html>

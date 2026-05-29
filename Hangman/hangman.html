@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kai's projects/Hangman/hangman</title>
+  </head>
+  <body>
+    <h1>Hangman!</h1>
+    <script>
+      var words = [
+        "toy",
+        "money",
+        "roblox",
+        "basketball",
+        "hat",
+        "firework",
+        "meme",
+        "ball",
+        "dictionary",
+        "fan",
+        "games",
+        "book",
+      ];
+      var word = words[Math.floor(Math.random() * words.length)];
+
+      var anwserArray = [];
+      for (var i = 0; i < word.length; i++) {
+        anwserArray[i] = "_";
+      }
+
+      var remaningLetters = word.length;
+
+      while (remaningLetters > 0) {
+        alert(anwserArray.join(" "));
+
+        var guess = prompt("Please type in a letter");
+        if (guess === null) {
+          break;
+        } else if (guess.length > 1) {
+          alert("Please enter 1 letter");
+        } else {
+          guess = guess.toLowerCase();
+          for (var j = 0; j < word.length; j++) {
+            if (guess === word[j]) {
+              anwserArray[j] = guess;
+              remaningLetters--;
+            }
+          }
+        }
+      }
+      alert(anwserArray.join(" "));
+      alert("Great job! The anwser was " + word);
+    </script>
+  </body>
+</html>
